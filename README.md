@@ -45,7 +45,7 @@ cp .env.example .env
 ### Open .env and update the following values
 ```bash
 DB_CONNECTION=mysql
-DB_DATABASE=zesan_01921324091
+DB_DATABASE=simplified_ecommerce
 ```
 ### Generate Application Key
 ```bash
@@ -53,7 +53,7 @@ php artisan key:generate
 ```
 
 ### Import Database
-Create a mysql database named `zesan_01921324091` Import the `zesan_01921324091.sql` file in the database.
+Create a MySQL database (for example `simplified_ecommerce`). If you prefer to import the SQL dump instead of running migrations, import the `.sql` file from the `database/` folder.
 
 
 
@@ -105,10 +105,8 @@ Open `http://localhost:8000` to view the project in your browser.
 - Subcategories: Stores subcategories linked to categories.
 - Products: Stores all product details, including price, image, and relationships to categories and subcategories.
 
-### Admin Credentials
-Open `http://localhost:8000/login` to go to the dashboard in your browser.
-- Admin Email: `gmzesan7767@gmail.com`
-- Admin Password: `12345678aA`
+### Admin Access
+Open `http://localhost:8000/login` to go to the dashboard in your browser. Admin login details are not published here. Run `php artisan db:seed` to create the seeded admin account, or create an account from the register page.
 
 ## Conclusion
 
